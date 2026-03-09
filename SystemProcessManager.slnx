@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ChildWorker/ChildWorker.csproj" />
+  <Project Path="SystemProcessManager/SystemProcessManager.csproj" />
+</Solution>
